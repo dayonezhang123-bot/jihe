@@ -18,6 +18,7 @@
     "moduleDetection": "force",
     "allowJs": true,
     "jsx": "react-jsx",
+    "baseUrl": ".", // 新增：指定基准目录为项目根目录
     "paths": {
       "@/*": [
         "./*"
